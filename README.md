@@ -78,7 +78,7 @@ This is a repo with links to everything you want to learn about data science, AI
 * [Top Free Learning Resources to Master LLM Agents](https://todatabeyond.com/blog/top-free-learning-resources-to-master-llm-agents)
 * [5 Free Tools to Run Large Language Models (LLM) Locally on Your Laptop](https://todatabeyond.com/blog/5-free-tools-to-run-large-language-models-locally-on-your-laptop)
 * [Deploying LLMs: Top Learning & Educational Resources to Get Started](https://todatabeyond.com/blog/deploying-llms-top-learning-and-educational-resources-to-get-started)
-* [Getting Started with LLM Inference Optimization: Best Resources](https://youssefh.substack.com/p/getting-started-with-llm-inference)
+* [Getting Started with LLM Inference Optimization: Best Resources](https://todatabeyond.com/blog/getting-started-with-llm-inference-optimization-best-resources)
 * [What is LLMOps and How to Get Started With It](https://todatabeyond.com/blog/what-is-llmops-and-how-to-get-started-with-it)
 * [Securing LLMs: Best Learning & Educational Resources](https://todatabeyond.com/blog/securing-llms-best-learning-and-educational-resources)
 
