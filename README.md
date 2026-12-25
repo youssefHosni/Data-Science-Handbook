@@ -1,6 +1,8 @@
 # Data-Science-Handbook  
 This is a repo with links to everything you want to learn about data science, AI & Generative AI and LLMs.
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. Most of the articles listed below can also be read there. The full learning path is in the book [A Beginner to Upper Intermediate Data Science Roadmap](https://todatabeyond.com/books/data-science-roadmap-beginner-to-upper-intermediate).
+
 [![GitHub license](https://img.shields.io/github/license/youssefHosni/Awesome-Data-Science-Resoruces.svg)](https://github.com/youssefHosni/Awesome-Data-Science-Resoruces/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/youssefHosni/Awesome-Data-Science-Resoruces.svg)](https://GitHub.com/youssefHosni/Awesome-Data-Science-Resoruces/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/youssefHosni/Awesome-Data-Science-Resoruces.svg)](https://GitHub.com/youssefHosni/Awesome-Data-Science-Resoruces/issues/)
